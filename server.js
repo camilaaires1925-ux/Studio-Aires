@@ -50,7 +50,7 @@ if (!existingAdmin) {
 }
 
 app.use(express.json());
-app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static(path.join(__dirname,)));
 app.use(
   session({
     secret: process.env.SESSION_SECRET || 'studio-aires-editorial-secret-key-2026',
