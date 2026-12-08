@@ -1,0 +1,223 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Studio Aires • Cartão Fidelidade Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="brand" id="brandHomeLink">
+        <span class="brand-sparkle">✦</span>
+        <div>
+          <span class="brand-name">Studio Aires</span>
+          <span class="brand-sub">Lash & Beauty Editorial</span>
+        </div>
+      </a>
+      <button id="btnLogout" class="btn-ghost-light hidden" type="button">Sair</button>
+    </div>
+  </header>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <main class="container main-wrapper">
+    <section id="viewLanding" class="view">
+      <div class="hero-card">
+        <div class="hero-glow"></div>
+        <span class="eyebrow">✦ Clube de Fidelidade Exclusivo</span>
+        <h1 class="hero-title">Seu olhar é sua essência.</h1>
+        <p class="hero-desc">
+          A cada extensão ou manutenção realizada no <strong>Studio Aires</strong>, você acumula um selo em seu cartão digital. Ao completar 6 visitas, você ganha <strong>15% de desconto</strong> no próximo atendimento.
+        </p>
+
+        <div class="hero-actions">
+          <button type="button" class="btn-primary" data-nav="viewRegister">Criar meu cartão</button>
+          <button type="button" class="btn-secondary-dark" data-nav="viewLogin">Já tenho conta • Entrar</button>
+        </div>
+      </div>
+
+      <div class="steps-card">
+        <h2 class="section-heading">Como funciona</h2>
+        <div class="steps-grid">
+          <div class="step-item">
+            <span class="step-num">01</span>
+            <div>
+              <h3>Cadastre-se em segundos</h3>
+              <p>Crie seu acesso rápido com nome e e-mail direto pelo celular.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">02</span>
+            <div>
+              <h3>Colecione 6 selos</h3>
+              <p>A cada atendimento ou manutenção, validamos um brilho no seu cartão.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">03</span>
+            <div>
+              <h3>Ganhe 15% OFF</h3>
+              <p>Completou os 6 selos? Seu benefício de 15% fica ativo automaticamente.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="viewRegister" class="view hidden">
+      <div class="form-card">
+        <button type="button" class="back-link" data-nav="viewLanding">← Voltar ao início</button>
+        <h2 class="form-title">Criar Cartão Fidelidade</h2>
+        <p class="form-subtitle">Preencha seus dados para acompanhar suas visitas no Studio Aires.</p>
+
+        <form id="formRegister" class="stack-form">
+          <div class="field">
+            <label for="regName">Nome completo</label>
+            <input type="text" id="regName" placeholder="Ex: Mariana Oliveira" required />
+          </div>
+          <div class="field">
+            <label for="regEmail">E-mail</label>
+            <input type="email" id="regEmail" placeholder="voce@exemplo.com" required />
+          </div>
+          <div class="field">
+            <label for="regPassword">Senha (mínimo 6 caracteres)</label>
+            <input type="password" id="regPassword" placeholder="Crie uma senha" minlength="6" required />
+          </div>
+          <button type="submit" class="btn-primary full-width">Ativar meu cartão</button>
+        </form>
+
+        <p class="form-footer-text">
+          Já possui cadastro? <button type="button" class="text-link" data-nav="viewLogin">Entrar agora</button>
+        </p>
+      </div>
+    </section>
+
+    <section id="viewLogin" class="view hidden">
+      <div class="form-card">
+        <button type="button" class="back-link" data-nav="viewLanding">← Voltar ao início</button>
+        <h2 class="form-title">Acessar minha conta</h2>
+        <p class="form-subtitle">Entre para visualizar seus selos ou acessar a gestão do estúdio.</p>
+
+        <form id="formLogin" class="stack-form">
+          <div class="field">
+            <label for="loginEmail">E-mail</label>
+            <input type="email" id="loginEmail" placeholder="voce@exemplo.com" required />
+          </div>
+          <div class="field">
+            <label for="loginPassword">Senha</label>
+            <input type="password" id="loginPassword" placeholder="Sua senha" required />
+          </div>
+          <div class="field-right">
+            <button type="button" class="text-link small" data-nav="viewForgot">Esqueci minha senha</button>
+          </div>
+          <button type="submit" class="btn-primary full-width">Entrar</button>
+        </form>
+
+        <p class="form-footer-text">
+          Primeira vez aqui? <button type="button" class="text-link" data-nav="viewRegister">Cadastrar-se</button>
+        </p>
+      </div>
+    </section>
+
+    <section id="viewForgot" class="view hidden">
+      <div class="form-card">
+        <button type="button" class="back-link" data-nav="viewLogin">← Voltar ao login</button>
+        <h2 class="form-title">Redefinir senha</h2>
+        <p class="form-subtitle">Informe seu e-mail cadastrado para gerar um código de verificação.</p>
+
+        <form id="formRequestReset" class="stack-form">
+          <div class="field">
+            <label for="forgotEmail">E-mail cadastrado</label>
+            <input type="email" id="forgotEmail" placeholder="voce@exemplo.com" required />
+          </div>
+          <button type="submit" class="btn-primary full-width">Gerar código de acesso</button>
+        </form>
+
+        <form id="formConfirmReset" class="stack-form hidden" style="margin-top: 1.25rem; padding-top: 1.25rem; border-top: 1px solid var(--border-light);">
+          <div id="demoCodeBanner" class="info-banner hidden"></div>
+          <div class="field">
+            <label for="resetCode">Código de 6 dígitos</label>
+            <input type="text" id="resetCode" placeholder="000000" maxlength="6" required />
+          </div>
+          <div class="field">
+            <label for="resetNewPassword">Nova senha</label>
+            <input type="password" id="resetNewPassword" placeholder="Mínimo 6 caracteres" minlength="6" required />
+          </div>
+          <button type="submit" class="btn-primary full-width">Salvar nova senha</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="viewClient" class="view hidden">
+      <div class="welcome-strip">
+        <div>
+          <span class="welcome-label">Olá,</span>
+          <h1 id="clientNameDisplay" class="welcome-name">Cliente</h1>
+        </div>
+        <span class="readonly-pill">Visualização oficial</span>
+      </div>
+
+      <div id="loyaltyCardVisual" class="loyalty-card">
+        <div class="card-satin-overlay"></div>
+        <div class="card-header">
+          <div>
+            <span class="card-brand">STUDIO AIRES</span>
+            <p class="card-slogan">“Seu olhar é sua essência”</p>
+          </div>
+          <span class="card-sparkle">✦</span>
+        </div>
+
+        <div id="stampsGrid" class="stamps-grid" aria-label="Progresso de 6 visitas"></div>
+
+        <div class="card-footer">
+          <span id="cardProgressText" class="card-progress">0 de 6 visitas concluídas</span>
+          <span class="card-reward-tag">Prêmio: 15% OFF</span>
+        </div>
+      </div>
+
+      <div id="rewardBanner" class="status-card"></div>
+
+      <div class="history-card">
+        <div class="history-header">
+          <h3 class="section-heading small">Histórico recente</h3>
+          <span id="redeemedBadge" class="cycle-badge">0 descontos já utilizados</span>
+        </div>
+        <ul id="clientHistoryList" class="history-list"></ul>
+      </div>
+    </section>
+
+    <section id="viewAdmin" class="view hidden">
+      <div class="admin-header">
+        <div>
+          <span class="eyebrow-dark">✦ Gestão do Estúdio</span>
+          <h1 class="admin-title">Painel Administrativo</h1>
+        </div>
+        <div class="admin-stats" id="adminStatsSummary"></div>
+      </div>
+
+      <div class="search-bar-card">
+        <label for="adminSearchInput" class="sr-only">Buscar cliente por nome</label>
+        <input
+          type="search"
+          id="adminSearchInput"
+          placeholder="Buscar cliente por nome ou e-mail..."
+          autocomplete="off"
+        />
+      </div>
+
+      <div id="adminClientsList" class="admin-clients-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Studio Aires • Seu olhar é sua essência</p>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
