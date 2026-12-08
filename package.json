@@ -1,7 +1,7 @@
 {
   "name": "studio-aires-fidelidade",
   "version": "1.0.0",
-  "description": "Cart„o Fidelidade Digital - Studio Aires",
+  "description": "Cart√£o Fidelidade Digital - Studio Aires",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
